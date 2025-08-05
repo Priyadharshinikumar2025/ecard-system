@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+    <%-  include('../layout/head.ejs') %>
+
+<body>
+    <%- include('../layout/nav.ejs') %>
+    <center>
+        <%if(edit){%>
+        <h1>welcome back to edit page</h1>
+    <%}else{%>
+    <h1>This is a product page</h1><%}%>
+        <div class="box">
+            
+            <form action="<%if(edit){%>/update-product <%}else{%> /product <%}%>" method="post">
+
+                <%if(edit){%>
+                    <input type="hidden" name="productId" value="<%= products.id%>">
+                    <%}%>
+
+                <label for="">Enter a Title </label>
+                <input type="text" placeholder="Enter a title to add" name="title" 
+                value="<%if(edit){%> <%=products.title%> <%}%> "/> <br> <br>
+
+                <label for="">Enter a ImageUrl</label>
+                <input type="text" placeholder="Enter a image url" name="imageUrl"
+                value="<%if(edit){%> <%=products.imageUrl%> <%}%> "/> <br> <br>
+
+                <label for="">Enter a desc</label>
+                <input type="text" placeholder="Enter a desc" name="desc"
+                value="<%if(edit){%> <%=products.desc%> <%}%> "/> <br> <br>
+
+                <label for="">Enter a price</label>
+                <input type="text" placeholder="Enter a price" name="price"
+                value="<%if(edit){%> <%=products.price%> <%}%> "/> <br> <br>
+
+                <label for="">Enter a delivery </label>
+                <input type="text" placeholder="Enter a delivery" name="delivery"
+                value="<%if(edit){%> <%=products.delivery%> <%}%> "/> <br> <br>
+
+                <button type="submit"> <%if(edit){%>Update Product<%}else{%>Add Product<%}%> </button>
+
+
+    
+            </form>
+        </div>
+    </center>
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+    <%-  include('../layout/head.ejs') %>
+    <body>
+        <%- include('../layout/nav.ejs') %>
+        <center>
+            <div class="shop">
+                <h1>This is edit and delete Product page</h1>
+                
+            </div>
+        </center>
+
+         <div class="card-container">
+            <% if(products.length>0){ %>
+                <%for(let i=0;i<products.length;i++){ %>
+                    <div class="card">
+                        <img src="<%= products[i].imageUrl%>" alt="<%= products[i].title%>">
+                        <h2><%= products[i].title%></h2> 
+                        <p><%=products[i].desc%></p>
+                        <p><b>Price: $</b> <%= products[i].price%></p>
+                        <p><b>delivery: </b> <%= products[i].delivery%></p>
+                        <div class="button-container">
+                            <button class="buyNow1"><a href="/edit-product/<%=products[i].id %>?edit=true">Edit</a></button>
+                            <form action="/delete-product" method="post">
+                                <input type="hidden" name="productId" value="<%=products[i].id %>">
+                                <button class="buyNow1">Delete</button>
+                            </form>
+                        </div>
+                    </div>
+                <%}%>
+                <%}else{%>
+                    <h1>No product is available</h1>
+                    <%}%>
+
+        </div>
+    </body>
+</html>

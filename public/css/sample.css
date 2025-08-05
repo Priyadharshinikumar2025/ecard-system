@@ -1,0 +1,136 @@
+*{
+    margin:0;
+    padding:0;
+} 
+body{
+    background: #788ae3;
+background: radial-gradient(circle, rgba(120, 138, 227, 1) 0%, rgba(252, 70, 107, 1) 100%);
+
+}
+
+nav{
+        background-color: #d0de64;
+        line-height: 60px;
+    }
+    nav label{
+        font-size: 20px;
+         color:rgb(15, 42, 196);
+       
+        padding-left: 180px;
+    }
+    nav ul{
+        float:right;
+        margin-right: 150px;
+    }
+    nav ul li{
+        list-style: none;
+        display: inline-block;
+        margin-right: 20px;
+    
+    }
+    nav ul li a{
+        font-size: 25px;
+        text-decoration: none;
+        color:rgb(15, 42, 196);
+        padding-right: 15px;
+
+    }
+    nav ul li a:hover{
+        color:red;
+    }
+    .box{
+        margin:50px 350px;
+        background-color: burlywood;
+        font-family: sans-serif;
+        font-size: 20px;
+        padding:50px;
+        box-shadow: 20px 20px brown;
+        border-radius: 50px;
+
+    }
+    .box h1{
+        padding:30px;
+    }
+    .box label,button{
+        font-size: 20px;
+        font-family: sans-serif;
+
+    }
+    .box button{
+        padding:20px;
+        margin:10px;
+        width:70%;
+        height: 30px;
+        border-radius: 20px;
+        background-color: blue;
+        color:white;
+        box-shadow: 10px 10px black;
+    }
+    .shop{
+        margin: 50px;
+    }
+    nav a.active{
+        color:rgb(226, 16, 121);
+    }
+    .notfound{
+        margin: 250px;
+    }
+    .card p,h2{
+        padding-left:80px;
+    }
+
+
+    .card{
+    box-shadow: 2px 2px 6px 2px #02343F;
+    height: 350px;
+    width: 250px;
+    margin-bottom: 30px;
+    background-color: whitesmoke;
+}
+.card h2,p{
+    padding-bottom: 3px;
+}
+
+.card img{
+    height: 200px;
+    width: 250px;
+    
+}
+
+
+
+.card-container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    
+}
+.button-container {
+    display: flex;
+    justify-content: space-evenly;
+    
+}
+.buyNow{
+    width: 99%;
+    height: 30px;
+    background-color: #02343F;
+    color: #F0EDCC;
+    border-radius: 15px;
+    
+}
+.buyNow1 {
+    width: 100px;
+    height: 30px;
+    background-color: #02343F;
+    color: #F0EDCC;
+    border-radius: 15px;
+    
+    
+}
+.buyNow1 a{
+    text-decoration: none;
+    color: #F0EDCC;
+}
+.cart h1{
+    margin-top:100px;
+}

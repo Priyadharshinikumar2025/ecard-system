@@ -1,0 +1,21 @@
+<nav>
+    <label>"Welcome To E-Cart"</label>
+    <ul>
+        
+        <li>
+            <a href="/" class="<% if(path =='/shop'){%> active <%} else{%> null <%}%>">Shop</a>
+        </li>
+        <li>
+            <a href="/product-details" class="<% if(path =='/product-details'){%> active <%} else{%> null <%}%>">product-details</a>
+        </li>
+        <li>
+            <a href="/cart" class="<% if(path =='/cart'){%> active <%} else{%> null <%}%>">cart</a>
+        </li>
+        <li>
+            <a href="/add-product" class="<% if(path =='/add-product'){%> active <%} else{%> null <%}%>">Add-Product</a>
+        </li>
+        <li>
+            <a href="/edit-product" class="<% if(path =='/edit-product'){%> active <%} else{%> null <%}%>">edit-Product</a>
+        </li>
+    </ul>
+</nav>

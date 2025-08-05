@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+    <%-  include('../layout/head.ejs') %>
+<body>
+    <%- include('../layout/nav.ejs') %>
+    <main class="body-container">
+    <center><h1>This is a Cart Page</h1></center>
+    <div class="card-container">
+        <% if(products.length>0){ %>
+            <%for(let i=0;i<products.length;i++){ %>
+                <div class="card" style="height: 350px;">
+                    <img src="<%= products[i].products.imageUrl%>" alt="<%= products[i].products.title%>">
+                    <h2><%= products[i].products.title%></h2> 
+                    <p><%=products[i].products.desc%></p>
+                    <p><b>Price: $</b> <%= products[i].products.price%></p>
+                    <p><b>delivery: </b> <%= products[i].products.delivery%></p>
+                    <p><b>Qty: </b><%= products[i].qty%></p>
+                    <div class="button-container">
+                        
+                        <form action="/delete-cart-items" method="post">
+                            <button class="buyNow1">Delete</button>
+                            <input type="hidden" name="productId" value="<%=products[i].products.id %>">
+                        </form>
+                    </div>
+                </div>
+                
+            <%}%>
+            <%}else{%>
+                <h1>No product is available</h1>
+                <%}%>
+
+    </div>
+    <center><h1>The Total Price is <%= productPrice%></h1></center>
+</main>
+</body>
+</html>
